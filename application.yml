@@ -1,0 +1,10 @@
+campusconnect:
+  application:
+    name: CampusConnect
+    environment: development
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
