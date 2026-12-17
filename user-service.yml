@@ -18,3 +18,4 @@ spring:
 jwt:
   secret: /1Hf4aeywtP2TAPLiHOQOKAj+nkV5Vgo/tAMtgQw1x0=
   access-token-expiration: 900000
+  refresh-token-expiration: 604800000
